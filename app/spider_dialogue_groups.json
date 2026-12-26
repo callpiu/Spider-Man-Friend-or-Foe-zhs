@@ -1,0 +1,1792 @@
+{
+ "h_spiderman_eng_dlg_078": [
+  "shared_spider_audit_07",
+  0,
+  1.44
+ ],
+ "h_blackcat_eng_dlg_114": [
+  "shared_spider_audit_07",
+  1.1,
+  2.6
+ ],
+ "h_blade_eng_dlg_132": [
+  "shared_spider_audit_07",
+  0.92,
+  2.44
+ ],
+ "h_greengoblin_eng_dlg_181": [
+  "shared_spider_audit_07",
+  0.78,
+  2.22
+ ],
+ "h_greengoblin_eng_dlg_182": [
+  "shared_spider_audit_07",
+  1.66,
+  3.12
+ ],
+ "h_ironfist_eng_dlg_106": [
+  "shared_spider_audit_07",
+  0.64,
+  2.1
+ ],
+ "h_lizard_eng_dlg_096": [
+  "shared_spider_audit_07",
+  0.67,
+  2.16
+ ],
+ "h_rhino_eng_dlg_114": [
+  "shared_spider_audit_07",
+  1.13,
+  2.6
+ ],
+ "h_sandman_eng_dlg_130": [
+  "shared_spider_audit_07",
+  0.66,
+  2.16
+ ],
+ "h_silversable_eng_dlg_116": [
+  "shared_spider_audit_07",
+  1.59,
+  3.08
+ ],
+ "h_surfergoblin_eng_dlg_109": [
+  "shared_spider_audit_07",
+  1.13,
+  2.56
+ ],
+ "h_venom_eng_dlg_021": [
+  "shared_spider_audit_07",
+  2.06,
+  3.58
+ ],
+ "h_doctoroctopus_eng_dlg_099": [
+  "shared_spider_audit_07",
+  1.02,
+  2.52
+ ],
+ "h_greengoblin_eng_dlg_184": [
+  "shared_spider_audit_07",
+  2.05,
+  3.54
+ ],
+ "h_prowler_eng_dlg_010": [
+  "shared_spider_audit_07",
+  0.6,
+  2.08
+ ],
+ "h_scorpion_eng_dlg_084": [
+  "shared_spider_audit_07",
+  0.96,
+  2.42
+ ],
+ "h_spiderman_eng_dlg_085": [
+  "shared_spider_audit_08",
+  0,
+  1.83
+ ],
+ "h_blackcat_eng_dlg_119": [
+  "shared_spider_audit_08",
+  1.4,
+  3.26
+ ],
+ "h_doctoroctopus_eng_dlg_098": [
+  "shared_spider_audit_08",
+  1.14,
+  2.96
+ ],
+ "h_sandman_eng_dlg_134": [
+  "shared_spider_audit_08",
+  0.75,
+  2.57
+ ],
+ "h_surfergoblin_eng_dlg_114": [
+  "shared_spider_audit_08",
+  0.73,
+  2.59
+ ],
+ "h_spiderman_eng_dlg_086": [
+  "shared_spider_audit_09",
+  0,
+  2.16
+ ],
+ "h_blackcat_eng_dlg_118": [
+  "shared_spider_audit_09",
+  1.7,
+  3.86
+ ],
+ "h_blade_eng_dlg_096": [
+  "shared_spider_audit_09",
+  2.7,
+  4.74
+ ],
+ "h_doctoroctopus_eng_dlg_100": [
+  "shared_spider_audit_09",
+  3.0,
+  5.14
+ ],
+ "h_greengoblin_eng_dlg_186": [
+  "shared_spider_audit_09",
+  1.86,
+  4.06
+ ],
+ "h_lizard_eng_dlg_102": [
+  "shared_spider_audit_09",
+  2.32,
+  4.5
+ ],
+ "h_rhino_eng_dlg_119": [
+  "shared_spider_audit_09",
+  2.4,
+  4.54
+ ],
+ "h_sandman_eng_dlg_135": [
+  "shared_spider_audit_09",
+  1.85,
+  3.98
+ ],
+ "h_scorpion_eng_dlg_088": [
+  "shared_spider_audit_09",
+  2.74,
+  4.9
+ ],
+ "h_silversable_eng_dlg_122": [
+  "shared_spider_audit_09",
+  2.27,
+  4.44
+ ],
+ "h_spiderman_eng_dlg_091": [
+  "shared_spider_audit_10",
+  0,
+  1.32
+ ],
+ "h_blackcat_eng_dlg_120": [
+  "shared_spider_audit_10",
+  0,
+  1.3
+ ],
+ "h_blade_eng_dlg_131": [
+  "shared_spider_audit_10",
+  0,
+  1.28
+ ],
+ "h_doctoroctopus_eng_dlg_101": [
+  "shared_spider_audit_10",
+  0.03,
+  1.31
+ ],
+ "h_ironfist_eng_dlg_113": [
+  "shared_spider_audit_10",
+  0,
+  1.34
+ ],
+ "h_lizard_eng_dlg_103": [
+  "shared_spider_audit_10",
+  0,
+  1.36
+ ],
+ "h_prowler_eng_dlg_015": [
+  "shared_spider_audit_10",
+  0.04,
+  1.3
+ ],
+ "h_rhino_eng_dlg_121": [
+  "shared_spider_audit_10",
+  0,
+  1.29
+ ],
+ "h_sandman_eng_dlg_136": [
+  "shared_spider_audit_10",
+  0,
+  1.28
+ ],
+ "h_scorpion_eng_dlg_090": [
+  "shared_spider_audit_10",
+  0,
+  1.27
+ ],
+ "h_surfergoblin_eng_dlg_115": [
+  "shared_spider_audit_10",
+  0,
+  1.28
+ ],
+ "h_venom_eng_dlg_025": [
+  "shared_spider_audit_10",
+  0,
+  1.32
+ ],
+ "h_spiderman_eng_dlg_092": [
+  "shared_spider_audit_11",
+  0,
+  1.63
+ ],
+ "h_blackcat_eng_dlg_121": [
+  "shared_spider_audit_11",
+  0.01,
+  1.63
+ ],
+ "h_blade_eng_dlg_098": [
+  "shared_spider_audit_11",
+  0,
+  1.63
+ ],
+ "h_greengoblin_eng_dlg_150": [
+  "shared_spider_audit_11",
+  0,
+  1.64
+ ],
+ "h_ironfist_eng_dlg_114": [
+  "shared_spider_audit_11",
+  0,
+  1.7
+ ],
+ "h_lizard_eng_dlg_104": [
+  "shared_spider_audit_11",
+  0.03,
+  1.63
+ ],
+ "h_prowler_eng_dlg_016": [
+  "shared_spider_audit_11",
+  0,
+  1.62
+ ],
+ "h_scorpion_eng_dlg_091": [
+  "shared_spider_audit_11",
+  0,
+  1.64
+ ],
+ "h_silversable_eng_dlg_125": [
+  "shared_spider_audit_11",
+  0,
+  1.62
+ ],
+ "h_venom_eng_dlg_026": [
+  "shared_spider_audit_11",
+  0,
+  1.68
+ ],
+ "h_spiderman_eng_dlg_093": [
+  "shared_spider_audit_12",
+  0,
+  3.32
+ ],
+ "h_blackcat_eng_dlg_122": [
+  "shared_spider_audit_12",
+  0,
+  3.32
+ ],
+ "h_blade_eng_dlg_099": [
+  "shared_spider_audit_12",
+  0,
+  3.31
+ ],
+ "h_doctoroctopus_eng_dlg_103": [
+  "shared_spider_audit_12",
+  0,
+  3.32
+ ],
+ "h_greengoblin_eng_dlg_151": [
+  "shared_spider_audit_12",
+  0,
+  3.06
+ ],
+ "h_ironfist_eng_dlg_115": [
+  "shared_spider_audit_12",
+  0,
+  3.34
+ ],
+ "h_lizard_eng_dlg_105": [
+  "shared_spider_audit_12",
+  0,
+  3.29
+ ],
+ "h_prowler_eng_dlg_017": [
+  "shared_spider_audit_12",
+  0,
+  3.31
+ ],
+ "h_rhino_eng_dlg_122": [
+  "shared_spider_audit_12",
+  0,
+  3.31
+ ],
+ "h_sandman_eng_dlg_137": [
+  "shared_spider_audit_12",
+  0,
+  3.25
+ ],
+ "h_scorpion_eng_dlg_092": [
+  "shared_spider_audit_12",
+  0,
+  3.31
+ ],
+ "h_silversable_eng_dlg_126": [
+  "shared_spider_audit_12",
+  0,
+  3.38
+ ],
+ "h_surfergoblin_eng_dlg_116": [
+  "shared_spider_audit_12",
+  0,
+  3.09
+ ],
+ "h_venom_eng_dlg_027": [
+  "shared_spider_audit_12",
+  0,
+  3.34
+ ],
+ "h_spiderman_eng_dlg_094": [
+  "shared_spider_audit_13",
+  0.02,
+  3.4
+ ],
+ "h_doctoroctopus_eng_dlg_102": [
+  "shared_spider_audit_13",
+  0,
+  3.38
+ ],
+ "h_greengoblin_eng_dlg_152": [
+  "shared_spider_audit_13",
+  0,
+  3.39
+ ],
+ "h_scorpion_eng_dlg_093": [
+  "shared_spider_audit_13",
+  0,
+  3.39
+ ],
+ "h_silversable_eng_dlg_124": [
+  "shared_spider_audit_13",
+  0,
+  3.39
+ ],
+ "h_spiderman_eng_dlg_096": [
+  "shared_spider_audit_14",
+  0,
+  1.92
+ ],
+ "h_blackcat_eng_dlg_124": [
+  "shared_spider_audit_14",
+  0,
+  1.93
+ ],
+ "h_blade_eng_dlg_101": [
+  "shared_spider_audit_14",
+  0,
+  1.89
+ ],
+ "h_doctoroctopus_eng_dlg_105": [
+  "shared_spider_audit_14",
+  0,
+  1.93
+ ],
+ "h_greengoblin_eng_dlg_154": [
+  "shared_spider_audit_14",
+  0,
+  1.93
+ ],
+ "h_ironfist_eng_dlg_117": [
+  "shared_spider_audit_14",
+  0,
+  1.91
+ ],
+ "h_lizard_eng_dlg_107": [
+  "shared_spider_audit_14",
+  0,
+  1.94
+ ],
+ "h_prowler_eng_dlg_019": [
+  "shared_spider_audit_14",
+  0,
+  1.98
+ ],
+ "h_rhino_eng_dlg_124": [
+  "shared_spider_audit_14",
+  0,
+  1.98
+ ],
+ "h_scorpion_eng_dlg_094": [
+  "shared_spider_audit_14",
+  0,
+  1.92
+ ],
+ "h_silversable_eng_dlg_128": [
+  "shared_spider_audit_14",
+  0,
+  1.92
+ ],
+ "h_surfergoblin_eng_dlg_118": [
+  "shared_spider_audit_14",
+  0,
+  1.92
+ ],
+ "h_venom_eng_dlg_028": [
+  "shared_spider_audit_14",
+  0,
+  1.93
+ ],
+ "h_spiderman_eng_dlg_097": [
+  "shared_spider_audit_15",
+  0,
+  2.88
+ ],
+ "h_blackcat_eng_dlg_125": [
+  "shared_spider_audit_15",
+  0,
+  2.9
+ ],
+ "h_blade_eng_dlg_102": [
+  "shared_spider_audit_15",
+  0,
+  2.88
+ ],
+ "h_doctoroctopus_eng_dlg_106": [
+  "shared_spider_audit_15",
+  0,
+  2.88
+ ],
+ "h_greengoblin_eng_dlg_155": [
+  "shared_spider_audit_15",
+  0,
+  2.9
+ ],
+ "h_ironfist_eng_dlg_118": [
+  "shared_spider_audit_15",
+  0,
+  2.9
+ ],
+ "h_lizard_eng_dlg_108": [
+  "shared_spider_audit_15",
+  0.08,
+  2.92
+ ],
+ "h_prowler_eng_dlg_020": [
+  "shared_spider_audit_15",
+  0,
+  2.9
+ ],
+ "h_rhino_eng_dlg_125": [
+  "shared_spider_audit_15",
+  0,
+  2.9
+ ],
+ "h_sandman_eng_dlg_140": [
+  "shared_spider_audit_15",
+  0,
+  2.8
+ ],
+ "h_scorpion_eng_dlg_095": [
+  "shared_spider_audit_15",
+  0,
+  2.9
+ ],
+ "h_silversable_eng_dlg_129": [
+  "shared_spider_audit_15",
+  0,
+  2.89
+ ],
+ "h_spiderman_eng_dlg_098": [
+  "shared_spider_audit_16",
+  0,
+  3.3
+ ],
+ "h_blackcat_eng_dlg_126": [
+  "shared_spider_audit_16",
+  0,
+  3.28
+ ],
+ "h_blade_eng_dlg_104": [
+  "shared_spider_audit_16",
+  0,
+  3.26
+ ],
+ "h_doctoroctopus_eng_dlg_107": [
+  "shared_spider_audit_16",
+  0,
+  3.29
+ ],
+ "h_greengoblin_eng_dlg_156": [
+  "shared_spider_audit_16",
+  0,
+  3.29
+ ],
+ "h_ironfist_eng_dlg_119": [
+  "shared_spider_audit_16",
+  0,
+  3.32
+ ],
+ "h_lizard_eng_dlg_109": [
+  "shared_spider_audit_16",
+  0,
+  3.34
+ ],
+ "h_prowler_eng_dlg_021": [
+  "shared_spider_audit_16",
+  0,
+  3.28
+ ],
+ "h_rhino_eng_dlg_126": [
+  "shared_spider_audit_16",
+  0,
+  3.32
+ ],
+ "h_sandman_eng_dlg_141": [
+  "shared_spider_audit_16",
+  0,
+  3.26
+ ],
+ "h_scorpion_eng_dlg_096": [
+  "shared_spider_audit_16",
+  0,
+  3.28
+ ],
+ "h_silversable_eng_dlg_130": [
+  "shared_spider_audit_16",
+  0,
+  3.42
+ ],
+ "h_surfergoblin_eng_dlg_119": [
+  "shared_spider_audit_16",
+  0,
+  3.29
+ ],
+ "h_spiderman_eng_dlg_102": [
+  "shared_spider_audit_17",
+  0,
+  2.25
+ ],
+ "h_blade_eng_dlg_106": [
+  "shared_spider_audit_17",
+  0.01,
+  2.23
+ ],
+ "h_scorpion_eng_dlg_097": [
+  "shared_spider_audit_17",
+  1.24,
+  3.52
+ ],
+ "h_spiderman_eng_dlg_103": [
+  "shared_spider_audit_18",
+  0,
+  1.24
+ ],
+ "h_blade_eng_dlg_107": [
+  "shared_spider_audit_18",
+  0,
+  1.25
+ ],
+ "h_venom_eng_dlg_029": [
+  "shared_spider_audit_18",
+  0,
+  1.24
+ ],
+ "h_spiderman_eng_dlg_104": [
+  "shared_spider_audit_19",
+  0,
+  1.62
+ ],
+ "h_rhino_eng_dlg_127": [
+  "shared_spider_audit_19",
+  1.4,
+  3.02
+ ],
+ "h_sandman_eng_dlg_142": [
+  "shared_spider_audit_19",
+  0.77,
+  2.39
+ ],
+ "h_silversable_eng_dlg_131": [
+  "shared_spider_audit_19",
+  3.57,
+  5.24
+ ],
+ "h_venom_eng_dlg_031": [
+  "shared_spider_audit_19",
+  1.64,
+  3.28
+ ],
+ "h_spiderman_eng_dlg_105": [
+  "shared_spider_audit_20",
+  0,
+  1.86
+ ],
+ "h_doctoroctopus_eng_dlg_110": [
+  "shared_spider_audit_20",
+  1.84,
+  3.68
+ ],
+ "h_greengoblin_eng_dlg_157": [
+  "shared_spider_audit_20",
+  2.1,
+  3.84
+ ],
+ "h_prowler_eng_dlg_022": [
+  "shared_spider_audit_20",
+  1.43,
+  3.27
+ ],
+ "h_rhino_eng_dlg_128": [
+  "shared_spider_audit_20",
+  1.52,
+  3.38
+ ],
+ "h_sandman_eng_dlg_143": [
+  "shared_spider_audit_20",
+  1.34,
+  3.12
+ ],
+ "h_silversable_eng_dlg_132": [
+  "shared_spider_audit_20",
+  1.92,
+  3.72
+ ],
+ "h_surfergoblin_eng_dlg_121": [
+  "shared_spider_audit_20",
+  2.02,
+  3.86
+ ],
+ "h_venom_eng_dlg_030": [
+  "shared_spider_audit_20",
+  2.0,
+  3.82
+ ],
+ "h_spiderman_eng_dlg_106": [
+  "shared_spider_audit_21",
+  0,
+  3.81
+ ],
+ "h_blackcat_eng_dlg_128": [
+  "shared_spider_audit_21",
+  1.34,
+  4.88
+ ],
+ "h_blade_eng_dlg_111": [
+  "shared_spider_audit_21",
+  1.68,
+  5.06
+ ],
+ "h_doctoroctopus_eng_dlg_108": [
+  "shared_spider_audit_21",
+  1.36,
+  5.22
+ ],
+ "h_greengoblin_eng_dlg_158": [
+  "shared_spider_audit_21",
+  3.44,
+  7.12
+ ],
+ "h_ironfist_eng_dlg_120": [
+  "shared_spider_audit_21",
+  1.29,
+  4.96
+ ],
+ "h_lizard_eng_dlg_114": [
+  "shared_spider_audit_21",
+  2.96,
+  6.8
+ ],
+ "h_prowler_eng_dlg_023": [
+  "shared_spider_audit_21",
+  1.53,
+  5.35
+ ],
+ "h_rhino_eng_dlg_129": [
+  "shared_spider_audit_21",
+  2.03,
+  5.92
+ ],
+ "h_scorpion_eng_dlg_138": [
+  "shared_spider_audit_21",
+  2.41,
+  6.16
+ ],
+ "h_spiderman_eng_dlg_107": [
+  "shared_spider_audit_22",
+  0.07,
+  2.66
+ ],
+ "h_blackcat_eng_dlg_131": [
+  "shared_spider_audit_22",
+  1.43,
+  4.04
+ ],
+ "h_blade_eng_dlg_109": [
+  "shared_spider_audit_22",
+  1.29,
+  3.86
+ ],
+ "h_doctoroctopus_eng_dlg_109": [
+  "shared_spider_audit_22",
+  2.81,
+  5.38
+ ],
+ "h_greengoblin_eng_dlg_159": [
+  "shared_spider_audit_22",
+  3.63,
+  6.16
+ ],
+ "h_lizard_eng_dlg_111": [
+  "shared_spider_audit_22",
+  2.12,
+  4.7
+ ],
+ "h_rhino_eng_dlg_130": [
+  "shared_spider_audit_22",
+  2.32,
+  4.92
+ ],
+ "h_surfergoblin_eng_dlg_122": [
+  "shared_spider_audit_22",
+  1.62,
+  4.12
+ ],
+ "h_spiderman_eng_dlg_109": [
+  "shared_spider_audit_23",
+  0.23,
+  1.68
+ ],
+ "h_blackcat_eng_dlg_127": [
+  "shared_spider_audit_23",
+  1.86,
+  3.28
+ ],
+ "h_blade_eng_dlg_110": [
+  "shared_spider_audit_23",
+  1.34,
+  2.76
+ ],
+ "h_doctoroctopus_eng_dlg_111": [
+  "shared_spider_audit_23",
+  3.87,
+  5.22
+ ],
+ "h_greengoblin_eng_dlg_160": [
+  "shared_spider_audit_23",
+  3.61,
+  4.96
+ ],
+ "h_ironfist_eng_dlg_122": [
+  "shared_spider_audit_23",
+  1.32,
+  2.62
+ ],
+ "h_lizard_eng_dlg_110": [
+  "shared_spider_audit_23",
+  1.28,
+  2.64
+ ],
+ "h_prowler_eng_dlg_025": [
+  "shared_spider_audit_23",
+  1.22,
+  2.54
+ ],
+ "h_rhino_eng_dlg_139": [
+  "shared_spider_audit_23",
+  1.88,
+  3.14
+ ],
+ "h_scorpion_eng_dlg_098": [
+  "shared_spider_audit_23",
+  1.47,
+  2.84
+ ],
+ "h_silversable_eng_dlg_134": [
+  "shared_spider_audit_23",
+  1.92,
+  3.32
+ ],
+ "h_surfergoblin_eng_dlg_123": [
+  "shared_spider_audit_23",
+  2.76,
+  4.12
+ ],
+ "h_venom_eng_dlg_032": [
+  "shared_spider_audit_23",
+  1.86,
+  3.36
+ ],
+ "h_spiderman_eng_dlg_110": [
+  "shared_spider_audit_24",
+  0,
+  2.74
+ ],
+ "h_blade_eng_dlg_113": [
+  "shared_spider_audit_24",
+  1.08,
+  3.73
+ ],
+ "h_ironfist_eng_dlg_123": [
+  "shared_spider_audit_24",
+  1.39,
+  3.99
+ ],
+ "h_lizard_eng_dlg_112": [
+  "shared_spider_audit_24",
+  1.32,
+  3.84
+ ],
+ "h_prowler_eng_dlg_024": [
+  "shared_spider_audit_24",
+  1.6,
+  4.26
+ ],
+ "h_sandman_eng_dlg_146": [
+  "shared_spider_audit_24",
+  1.89,
+  4.15
+ ],
+ "h_spiderman_eng_dlg_111": [
+  "shared_spider_audit_25",
+  0.08,
+  2.42
+ ],
+ "h_blackcat_eng_dlg_130": [
+  "shared_spider_audit_25",
+  1.3,
+  3.7
+ ],
+ "h_greengoblin_eng_dlg_161": [
+  "shared_spider_audit_25",
+  3.96,
+  6.3
+ ],
+ "h_ironfist_eng_dlg_124": [
+  "shared_spider_audit_25",
+  1.76,
+  4.12
+ ],
+ "h_rhino_eng_dlg_132": [
+  "shared_spider_audit_25",
+  1.64,
+  3.98
+ ],
+ "h_sandman_eng_dlg_147": [
+  "shared_spider_audit_25",
+  1.68,
+  4.02
+ ],
+ "h_scorpion_eng_dlg_100": [
+  "shared_spider_audit_25",
+  1.18,
+  3.58
+ ],
+ "h_venom_eng_dlg_033": [
+  "shared_spider_audit_25",
+  1.81,
+  4.11
+ ],
+ "h_spiderman_eng_dlg_113": [
+  "shared_spider_audit_26",
+  0,
+  1.75
+ ],
+ "h_blackcat_eng_dlg_129": [
+  "shared_spider_audit_26",
+  3.5,
+  5.2
+ ],
+ "h_blade_eng_dlg_112": [
+  "shared_spider_audit_26",
+  0.78,
+  2.48
+ ],
+ "h_ironfist_eng_dlg_125": [
+  "shared_spider_audit_26",
+  2.44,
+  4.18
+ ],
+ "h_lizard_eng_dlg_113": [
+  "shared_spider_audit_26",
+  1.94,
+  3.68
+ ],
+ "h_rhino_eng_dlg_133": [
+  "shared_spider_audit_26",
+  2.46,
+  4.12
+ ],
+ "h_sandman_eng_dlg_148": [
+  "shared_spider_audit_26",
+  2.1,
+  3.78
+ ],
+ "h_spiderman_eng_dlg_114": [
+  "shared_spider_audit_27",
+  0,
+  1.3
+ ],
+ "h_sandman_eng_dlg_149": [
+  "shared_spider_audit_27",
+  0,
+  1.31
+ ],
+ "h_blade_eng_dlg_114": [
+  "shared_spider_audit_27",
+  0,
+  1.32
+ ],
+ "h_doctoroctopus_eng_dlg_112": [
+  "shared_spider_audit_27",
+  0,
+  1.36
+ ],
+ "h_greengoblin_eng_dlg_180": [
+  "shared_spider_audit_27",
+  0,
+  1.36
+ ],
+ "h_ironfist_eng_dlg_126": [
+  "shared_spider_audit_27",
+  0,
+  1.34
+ ],
+ "h_prowler_eng_dlg_029": [
+  "shared_spider_audit_27",
+  0,
+  1.36
+ ],
+ "h_lizard_eng_dlg_115": [
+  "shared_spider_audit_27",
+  0,
+  1.35
+ ],
+ "h_rhino_eng_dlg_134": [
+  "shared_spider_audit_27",
+  0,
+  1.35
+ ],
+ "h_venom_eng_dlg_034": [
+  "shared_spider_audit_27",
+  0,
+  1.38
+ ],
+ "h_spiderman_eng_dlg_115": [
+  "shared_spider_audit_28",
+  0,
+  1.32
+ ],
+ "h_rhino_eng_dlg_135": [
+  "shared_spider_audit_28",
+  0,
+  1.35
+ ],
+ "h_spiderman_eng_dlg_116": [
+  "shared_spider_audit_29",
+  0,
+  0.94
+ ],
+ "h_blackcat_eng_dlg_132": [
+  "shared_spider_audit_29",
+  0,
+  1.0
+ ],
+ "h_blade_eng_dlg_115": [
+  "shared_spider_audit_29",
+  0,
+  0.96
+ ],
+ "h_greengoblin_eng_dlg_165": [
+  "shared_spider_audit_29",
+  0,
+  1.0
+ ],
+ "h_ironfist_eng_dlg_127": [
+  "shared_spider_audit_29",
+  0,
+  1.04
+ ],
+ "h_lizard_eng_dlg_116": [
+  "shared_spider_audit_29",
+  0,
+  1.01
+ ],
+ "h_prowler_eng_dlg_027": [
+  "shared_spider_audit_29",
+  0,
+  1.0
+ ],
+ "h_scorpion_eng_dlg_101": [
+  "shared_spider_audit_29",
+  0,
+  1.07
+ ],
+ "h_spiderman_eng_dlg_117": [
+  "shared_spider_audit_29",
+  0,
+  1.5
+ ],
+ "h_greengoblin_eng_dlg_164": [
+  "shared_spider_audit_29",
+  0,
+  1.53
+ ],
+ "h_sandman_eng_dlg_111": [
+  "shared_spider_audit_29",
+  0,
+  1.52
+ ],
+ "h_sandman_eng_dlg_112": [
+  "shared_spider_audit_29",
+  0,
+  1.56
+ ],
+ "h_silversable_eng_dlg_136": [
+  "shared_spider_audit_29",
+  0,
+  1.52
+ ],
+ "h_surfergoblin_eng_dlg_124": [
+  "shared_spider_audit_29",
+  0,
+  1.53
+ ],
+ "h_spiderman_eng_dlg_118": [
+  "shared_spider_audit_30",
+  0,
+  1.64
+ ],
+ "h_doctoroctopus_eng_dlg_113": [
+  "shared_spider_audit_30",
+  0,
+  1.72
+ ],
+ "h_greengoblin_eng_dlg_166": [
+  "shared_spider_audit_30",
+  0,
+  1.64
+ ],
+ "h_scorpion_eng_dlg_102": [
+  "shared_spider_audit_30",
+  0,
+  1.67
+ ],
+ "h_spiderman_eng_dlg_120": [
+  "shared_spider_audit_30",
+  0,
+  1.46
+ ],
+ "h_blackcat_eng_dlg_133": [
+  "shared_spider_audit_30",
+  0,
+  1.45
+ ],
+ "h_doctoroctopus_eng_dlg_114": [
+  "shared_spider_audit_30",
+  0.01,
+  1.47
+ ],
+ "h_prowler_eng_dlg_028": [
+  "shared_spider_audit_30",
+  0,
+  1.45
+ ],
+ "h_scorpion_eng_dlg_103": [
+  "shared_spider_audit_30",
+  0,
+  1.48
+ ],
+ "h_surfergoblin_eng_dlg_125": [
+  "shared_spider_audit_30",
+  0,
+  1.47
+ ],
+ "h_venom_eng_dlg_035": [
+  "shared_spider_audit_30",
+  0,
+  1.46
+ ],
+ "h_spiderman_eng_dlg_122": [
+  "shared_spider_audit_31",
+  0,
+  0.88
+ ],
+ "h_rhino_eng_dlg_136": [
+  "shared_spider_audit_31",
+  0,
+  0.9
+ ],
+ "h_silversable_eng_dlg_137": [
+  "shared_spider_audit_31",
+  0,
+  0.9
+ ],
+ "h_surfergoblin_eng_dlg_126": [
+  "shared_spider_audit_31",
+  0,
+  0.9
+ ],
+ "h_spiderman_eng_dlg_123": [
+  "shared_spider_audit_32",
+  0.08,
+  1.54
+ ],
+ "h_rhino_eng_dlg_138": [
+  "shared_spider_audit_32",
+  0.03,
+  1.59
+ ],
+ "h_spiderman_eng_dlg_125": [
+  "shared_spider_audit_33",
+  0,
+  1.6
+ ],
+ "h_blackcat_eng_dlg_137": [
+  "shared_spider_audit_33",
+  0,
+  1.65
+ ],
+ "h_doctoroctopus_eng_dlg_118": [
+  "shared_spider_audit_33",
+  0,
+  1.59
+ ],
+ "h_greengoblin_eng_dlg_169": [
+  "shared_spider_audit_33",
+  0,
+  1.57
+ ],
+ "h_ironfist_eng_dlg_094": [
+  "shared_spider_audit_33",
+  0,
+  1.63
+ ],
+ "h_lizard_eng_dlg_121": [
+  "shared_spider_audit_33",
+  0,
+  1.64
+ ],
+ "h_prowler_eng_dlg_031": [
+  "shared_spider_audit_33",
+  0,
+  1.7
+ ],
+ "h_rhino_eng_dlg_105": [
+  "shared_spider_audit_33",
+  0,
+  1.74
+ ],
+ "h_sandman_eng_dlg_116": [
+  "shared_spider_audit_33",
+  0,
+  1.6
+ ],
+ "h_scorpion_eng_dlg_106": [
+  "shared_spider_audit_33",
+  0,
+  1.62
+ ],
+ "h_silversable_eng_dlg_143": [
+  "shared_spider_audit_33",
+  0,
+  1.63
+ ],
+ "h_surfergoblin_eng_dlg_129": [
+  "shared_spider_audit_33",
+  0,
+  1.71
+ ],
+ "h_venom_eng_dlg_037": [
+  "shared_spider_audit_33",
+  0,
+  1.74
+ ],
+ "h_spiderman_eng_dlg_126": [
+  "shared_spider_audit_34",
+  0,
+  1.2
+ ],
+ "h_blackcat_eng_dlg_103": [
+  "shared_spider_audit_34",
+  0,
+  1.24
+ ],
+ "h_doctoroctopus_eng_dlg_119": [
+  "shared_spider_audit_34",
+  0,
+  1.26
+ ],
+ "h_greengoblin_eng_dlg_170": [
+  "shared_spider_audit_34",
+  0,
+  1.19
+ ],
+ "h_ironfist_eng_dlg_131": [
+  "shared_spider_audit_34",
+  0,
+  1.18
+ ],
+ "h_lizard_eng_dlg_120": [
+  "shared_spider_audit_34",
+  0,
+  1.21
+ ],
+ "h_prowler_eng_dlg_032": [
+  "shared_spider_audit_34",
+  0,
+  1.22
+ ],
+ "h_rhino_eng_dlg_104": [
+  "shared_spider_audit_34",
+  0,
+  1.22
+ ],
+ "h_sandman_eng_dlg_117": [
+  "shared_spider_audit_34",
+  0,
+  1.2
+ ],
+ "h_scorpion_eng_dlg_107": [
+  "shared_spider_audit_34",
+  0,
+  1.26
+ ],
+ "h_silversable_eng_dlg_144": [
+  "shared_spider_audit_34",
+  0,
+  1.21
+ ],
+ "h_surfergoblin_eng_dlg_130": [
+  "shared_spider_audit_34",
+  0,
+  1.43
+ ],
+ "h_venom_eng_dlg_038": [
+  "shared_spider_audit_34",
+  0,
+  1.22
+ ],
+ "h_spiderman_eng_dlg_127": [
+  "shared_spider_audit_35",
+  0.01,
+  2.5
+ ],
+ "h_doctoroctopus_eng_dlg_123": [
+  "shared_spider_audit_35",
+  0.08,
+  2.5
+ ],
+ "h_ironfist_eng_dlg_097": [
+  "shared_spider_audit_35",
+  0.13,
+  2.49
+ ],
+ "h_lizard_eng_dlg_124": [
+  "shared_spider_audit_35",
+  0,
+  2.54
+ ],
+ "h_prowler_eng_dlg_036": [
+  "shared_spider_audit_35",
+  0.04,
+  2.46
+ ],
+ "h_rhino_eng_dlg_109": [
+  "shared_spider_audit_35",
+  0.11,
+  2.49
+ ],
+ "h_sandman_eng_dlg_122": [
+  "shared_spider_audit_35",
+  0.06,
+  2.48
+ ],
+ "h_silversable_eng_dlg_147": [
+  "shared_spider_audit_35",
+  0,
+  2.52
+ ],
+ "h_venom_eng_dlg_040": [
+  "shared_spider_audit_35",
+  0.05,
+  2.49
+ ],
+ "h_spiderman_eng_dlg_128": [
+  "shared_spider_audit_36",
+  0,
+  2.08
+ ],
+ "h_blade_eng_dlg_124": [
+  "shared_spider_audit_36",
+  0,
+  2.28
+ ],
+ "h_greengoblin_eng_dlg_176": [
+  "shared_spider_audit_36",
+  0,
+  2.04
+ ],
+ "h_silversable_eng_dlg_110": [
+  "shared_spider_audit_36",
+  0,
+  2.0
+ ],
+ "h_spiderman_eng_dlg_129": [
+  "shared_spider_audit_37",
+  0,
+  1.38
+ ],
+ "h_blade_eng_dlg_103": [
+  "shared_spider_audit_37",
+  0,
+  1.36
+ ],
+ "h_greengoblin_eng_dlg_175": [
+  "shared_spider_audit_37",
+  0,
+  1.37
+ ],
+ "h_ironfist_eng_dlg_099": [
+  "shared_spider_audit_37",
+  0,
+  1.4
+ ],
+ "h_lizard_eng_dlg_093": [
+  "shared_spider_audit_37",
+  0,
+  1.41
+ ],
+ "h_rhino_eng_dlg_108": [
+  "shared_spider_audit_37",
+  0,
+  1.48
+ ],
+ "h_sandman_eng_dlg_121": [
+  "shared_spider_audit_37",
+  0,
+  1.37
+ ],
+ "h_silversable_eng_dlg_111": [
+  "shared_spider_audit_37",
+  0,
+  1.39
+ ],
+ "h_venom_eng_dlg_041": [
+  "shared_spider_audit_37",
+  0,
+  1.41
+ ],
+ "h_spiderman_eng_dlg_130": [
+  "shared_spider_audit_38",
+  0.1,
+  0.92
+ ],
+ "h_blackcat_eng_dlg_106": [
+  "shared_spider_audit_38",
+  0,
+  0.91
+ ],
+ "h_greengoblin_eng_dlg_174": [
+  "shared_spider_audit_38",
+  0.04,
+  0.9
+ ],
+ "h_ironfist_eng_dlg_098": [
+  "shared_spider_audit_38",
+  0.03,
+  0.89
+ ],
+ "h_lizard_eng_dlg_123": [
+  "shared_spider_audit_38",
+  0.08,
+  0.88
+ ],
+ "h_scorpion_eng_dlg_111": [
+  "shared_spider_audit_38",
+  0.03,
+  0.87
+ ],
+ "h_surfergoblin_eng_dlg_101": [
+  "shared_spider_audit_38",
+  0.04,
+  0.9
+ ],
+ "h_spiderman_eng_dlg_131": [
+  "shared_spider_audit_39",
+  0.06,
+  1.1
+ ],
+ "h_blackcat_eng_dlg_107": [
+  "shared_spider_audit_39",
+  0,
+  1.12
+ ],
+ "h_silversable_eng_dlg_112": [
+  "shared_spider_audit_39",
+  0.08,
+  1.1
+ ],
+ "h_spiderman_eng_dlg_132": [
+  "shared_spider_audit_40",
+  0,
+  0.65
+ ],
+ "h_blackcat_eng_dlg_108": [
+  "shared_spider_audit_40",
+  0,
+  0.77
+ ],
+ "h_doctoroctopus_eng_dlg_124": [
+  "shared_spider_audit_40",
+  0,
+  0.77
+ ],
+ "h_prowler_eng_dlg_037": [
+  "shared_spider_audit_40",
+  0,
+  0.82
+ ],
+ "h_sandman_eng_dlg_123": [
+  "shared_spider_audit_40",
+  0,
+  0.74
+ ],
+ "h_surfergoblin_eng_dlg_102": [
+  "shared_spider_audit_40",
+  0,
+  0.77
+ ],
+ "h_venom_eng_dlg_042": [
+  "shared_spider_audit_40",
+  0,
+  0.78
+ ],
+ "h_spiderman_eng_dlg_133": [
+  "shared_spider_audit_41",
+  0.02,
+  1.16
+ ],
+ "h_blackcat_eng_dlg_109": [
+  "shared_spider_audit_41",
+  0,
+  1.13
+ ],
+ "h_blade_eng_dlg_125": [
+  "shared_spider_audit_41",
+  0.07,
+  1.19
+ ],
+ "h_ironfist_eng_dlg_100": [
+  "shared_spider_audit_41",
+  0,
+  1.22
+ ],
+ "h_lizard_eng_dlg_125": [
+  "shared_spider_audit_41",
+  0.05,
+  1.17
+ ],
+ "h_scorpion_eng_dlg_113": [
+  "shared_spider_audit_41",
+  0,
+  1.17
+ ],
+ "h_surfergoblin_eng_dlg_103": [
+  "shared_spider_audit_41",
+  0,
+  1.2
+ ],
+ "h_spiderman_eng_dlg_134": [
+  "shared_spider_audit_42",
+  0,
+  0.84
+ ],
+ "h_ironfist_eng_dlg_101": [
+  "shared_spider_audit_42",
+  0,
+  0.93
+ ],
+ "h_prowler_eng_dlg_038": [
+  "shared_spider_audit_42",
+  0,
+  0.87
+ ],
+ "h_sandman_eng_dlg_124": [
+  "shared_spider_audit_42",
+  0,
+  0.87
+ ],
+ "h_scorpion_eng_dlg_114": [
+  "shared_spider_audit_42",
+  0,
+  0.94
+ ],
+ "h_spiderman_eng_dlg_136": [
+  "shared_spider_audit_43",
+  0,
+  1.94
+ ],
+ "h_blade_eng_dlg_126": [
+  "shared_spider_audit_43",
+  0,
+  1.94
+ ],
+ "h_prowler_eng_dlg_039": [
+  "shared_spider_audit_43",
+  0.01,
+  1.97
+ ],
+ "h_sandman_eng_dlg_125": [
+  "shared_spider_audit_43",
+  0,
+  1.96
+ ],
+ "h_scorpion_eng_dlg_115": [
+  "shared_spider_audit_43",
+  0,
+  1.93
+ ],
+ "h_spiderman_eng_dlg_137": [
+  "shared_spider_audit_44",
+  0,
+  2.38
+ ],
+ "h_blackcat_eng_dlg_110": [
+  "shared_spider_audit_44",
+  0,
+  2.36
+ ],
+ "h_blade_eng_dlg_127": [
+  "shared_spider_audit_44",
+  0,
+  2.36
+ ],
+ "h_greengoblin_eng_dlg_177": [
+  "shared_spider_audit_44",
+  0,
+  2.34
+ ],
+ "h_ironfist_eng_dlg_103": [
+  "shared_spider_audit_44",
+  0,
+  2.36
+ ],
+ "h_lizard_eng_dlg_092": [
+  "shared_spider_audit_44",
+  0,
+  2.35
+ ],
+ "h_prowler_eng_dlg_040": [
+  "shared_spider_audit_44",
+  0,
+  2.38
+ ],
+ "h_rhino_eng_dlg_110": [
+  "shared_spider_audit_44",
+  0,
+  2.36
+ ],
+ "h_sandman_eng_dlg_126": [
+  "shared_spider_audit_44",
+  0,
+  2.35
+ ],
+ "h_scorpion_eng_dlg_116": [
+  "shared_spider_audit_44",
+  0,
+  2.36
+ ],
+ "h_silversable_eng_dlg_113": [
+  "shared_spider_audit_44",
+  0,
+  2.36
+ ],
+ "h_surfergoblin_eng_dlg_105": [
+  "shared_spider_audit_44",
+  0,
+  2.37
+ ],
+ "h_venom_eng_dlg_043": [
+  "shared_spider_audit_44",
+  0,
+  2.38
+ ],
+ "h_spiderman_eng_dlg_138": [
+  "shared_spider_audit_45",
+  0.21,
+  2.87
+ ],
+ "h_blackcat_eng_dlg_111": [
+  "shared_spider_audit_45",
+  0.15,
+  2.81
+ ],
+ "h_blade_eng_dlg_128": [
+  "shared_spider_audit_45",
+  0.2,
+  2.86
+ ],
+ "h_greengoblin_eng_dlg_178": [
+  "shared_spider_audit_45",
+  0.23,
+  2.85
+ ],
+ "h_ironfist_eng_dlg_104": [
+  "shared_spider_audit_45",
+  0.22,
+  2.88
+ ],
+ "h_prowler_eng_dlg_041": [
+  "shared_spider_audit_45",
+  0.22,
+  2.88
+ ],
+ "h_rhino_eng_dlg_111": [
+  "shared_spider_audit_45",
+  0.22,
+  2.86
+ ],
+ "h_sandman_eng_dlg_127": [
+  "shared_spider_audit_45",
+  0.23,
+  2.87
+ ],
+ "h_scorpion_eng_dlg_117": [
+  "shared_spider_audit_45",
+  0.21,
+  2.87
+ ],
+ "h_silversable_eng_dlg_114": [
+  "shared_spider_audit_45",
+  0.17,
+  2.71
+ ],
+ "h_surfergoblin_eng_dlg_106": [
+  "shared_spider_audit_45",
+  0.16,
+  2.88
+ ],
+ "h_venom_eng_dlg_044": [
+  "shared_spider_audit_45",
+  0.23,
+  2.89
+ ],
+ "h_spiderman_eng_dlg_139": [
+  "shared_spider_audit_46",
+  0.05,
+  2.39
+ ],
+ "h_blackcat_eng_dlg_112": [
+  "shared_spider_audit_46",
+  0.09,
+  2.37
+ ],
+ "h_blade_eng_dlg_129": [
+  "shared_spider_audit_46",
+  0.05,
+  2.37
+ ],
+ "h_doctoroctopus_eng_dlg_127": [
+  "shared_spider_audit_46",
+  0,
+  2.37
+ ],
+ "h_greengoblin_eng_dlg_179": [
+  "shared_spider_audit_46",
+  0.05,
+  2.39
+ ],
+ "h_ironfist_eng_dlg_105": [
+  "shared_spider_audit_46",
+  0.08,
+  2.38
+ ],
+ "h_lizard_eng_dlg_094": [
+  "shared_spider_audit_46",
+  0.12,
+  2.38
+ ],
+ "h_prowler_eng_dlg_042": [
+  "shared_spider_audit_46",
+  0.04,
+  2.38
+ ],
+ "h_rhino_eng_dlg_112": [
+  "shared_spider_audit_46",
+  0,
+  2.38
+ ],
+ "h_sandman_eng_dlg_128": [
+  "shared_spider_audit_46",
+  0,
+  2.35
+ ],
+ "h_scorpion_eng_dlg_118": [
+  "shared_spider_audit_46",
+  0.02,
+  2.36
+ ],
+ "h_silversable_eng_dlg_115": [
+  "shared_spider_audit_46",
+  0,
+  2.38
+ ],
+ "h_surfergoblin_eng_dlg_107": [
+  "shared_spider_audit_46",
+  0.03,
+  2.37
+ ],
+ "h_venom_eng_dlg_045": [
+  "shared_spider_audit_46",
+  0.05,
+  2.37
+ ],
+ "h_spiderman_eng_dlg_140": [
+  "shared_spider_audit_47",
+  0.02,
+  1.54
+ ],
+ "h_blade_eng_dlg_130": [
+  "shared_spider_audit_47",
+  0,
+  1.64
+ ],
+ "h_greengoblin_eng_dlg_163": [
+  "shared_spider_audit_47",
+  0,
+  1.58
+ ],
+ "h_prowler_eng_dlg_043": [
+  "shared_spider_audit_47",
+  0.03,
+  1.55
+ ],
+ "h_rhino_eng_dlg_113": [
+  "shared_spider_audit_47",
+  0,
+  1.55
+ ],
+ "h_sandman_eng_dlg_129": [
+  "shared_spider_audit_47",
+  0,
+  1.4
+ ],
+ "h_scorpion_eng_dlg_110": [
+  "shared_spider_audit_47",
+  0.01,
+  1.57
+ ],
+ "h_silversable_eng_dlg_141": [
+  "shared_spider_audit_47",
+  0,
+  1.62
+ ],
+ "h_surfergoblin_eng_dlg_108": [
+  "shared_spider_audit_47",
+  0,
+  1.58
+ ],
+ "h_venom_eng_dlg_020": [
+  "shared_spider_audit_47",
+  0,
+  1.64
+ ],
+ "h_spiderman_eng_dlg_141": [
+  "shared_spider_audit_48",
+  0,
+  1.6
+ ],
+ "h_doctoroctopus_eng_dlg_128": [
+  "shared_spider_audit_48",
+  0,
+  1.62
+ ]
+}

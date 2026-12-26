@@ -1,0 +1,582 @@
+{
+ "char_gen_eng_dlg_001": [
+  "Location: Cairo.",
+  "地点，开罗。"
+ ],
+ "char_gen_eng_dlg_033": [
+  "Invincibility.",
+  "无敌。"
+ ],
+ "char_gen_eng_dlg_143": [
+  "Ready?",
+  "准备好了吗？"
+ ],
+ "char_gen_eng_dlg_144": [
+  "Begin!",
+  "开始！"
+ ],
+ "char_gen_eng_dlg_207": [
+  "Knockout!",
+  "击倒！"
+ ],
+ "char_gen_eng_dlg_208": [
+  "Knockout!",
+  "击倒！"
+ ],
+ "h_blackcat_eng_dlg_025": [
+  "Pah! Phantoms!",
+  "啧，是幻影兽！"
+ ],
+ "h_blackcat_eng_dlg_060": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_blackcat_eng_dlg_062": [
+  "Move out.",
+  "出发！"
+ ],
+ "h_blackcat_eng_dlg_066": [
+  "Come on.",
+  "快点！"
+ ],
+ "h_blackcat_eng_dlg_073": [
+  "Fabulous.",
+  "太棒了！"
+ ],
+ "h_blackcat_eng_dlg_074": [
+  "Excellent.",
+  "好极了！"
+ ],
+ "h_blackcat_eng_dlg_077": [
+  "Yeah!",
+  "好！"
+ ],
+ "h_blackcat_eng_dlg_081": [
+  "Great!",
+  "好样的！"
+ ],
+ "h_blackcat_eng_dlg_082": [
+  "Wow!",
+  "哇！"
+ ],
+ "h_blackcat_eng_dlg_089": [
+  "Alright!",
+  "好！"
+ ],
+ "h_blackcat_eng_dlg_090": [
+  "Yeah!",
+  "好！"
+ ],
+ "h_blade_eng_dlg_004": [
+  "Naturally.",
+  "那当然。"
+ ],
+ "h_blade_eng_dlg_007": [
+  "Let's move.",
+  "走吧！"
+ ],
+ "h_blade_eng_dlg_008": [
+  "Move out.",
+  "出发！"
+ ],
+ "h_blade_eng_dlg_020": [
+  "trouble ahead.",
+  "前面有麻烦。"
+ ],
+ "h_blade_eng_dlg_022": [
+  "Interesting.",
+  "有意思。"
+ ],
+ "h_blade_eng_dlg_023": [
+  "Get ready,",
+  "准备好！"
+ ],
+ "h_blade_eng_dlg_030": [
+  "Monsters, huh?",
+  "怪物，是吧？"
+ ],
+ "h_blade_eng_dlg_060": [
+  "It's over.",
+  "结束了。"
+ ],
+ "h_blade_eng_dlg_062": [
+  "Good work.",
+  "干得好。"
+ ],
+ "h_blade_eng_dlg_064": [
+  "Nice,",
+  "漂亮！"
+ ],
+ "h_doctoroctopus_eng_dlg_021": [
+  "Phantoms!",
+  "幻影兽！"
+ ],
+ "h_doctoroctopus_eng_dlg_054": [
+  "Victory.",
+  "胜利了！"
+ ],
+ "h_doctoroctopus_eng_dlg_055": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_doctoroctopus_eng_dlg_061": [
+  "Look.",
+  "快看！"
+ ],
+ "h_doctoroctopus_eng_dlg_066": [
+  "Congratulations.",
+  "恭喜！"
+ ],
+ "h_doctoroctopus_eng_dlg_068": [
+  "Yes.",
+  "好！"
+ ],
+ "h_doctoroctopus_eng_dlg_071": [
+  "Excellent.",
+  "好极了！"
+ ],
+ "h_doctoroctopus_eng_dlg_073": [
+  "Great.",
+  "好样的！"
+ ],
+ "h_doctoroctopus_eng_dlg_074": [
+  "Wonderful.",
+  "太好了！"
+ ],
+ "h_doctoroctopus_eng_dlg_090": [
+  "Hurry up, hurry up, hurry up!",
+  "快点，快点，快点！"
+ ],
+ "h_greengoblin_eng_dlg_087": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_greengoblin_eng_dlg_102": [
+  "Behold!",
+  "看好了！"
+ ],
+ "h_greengoblin_eng_dlg_111": [
+  "Great!",
+  "好样的！"
+ ],
+ "h_greengoblin_eng_dlg_113": [
+  "Excellent!",
+  "好极了！"
+ ],
+ "h_greengoblin_eng_dlg_114": [
+  "Excellent!",
+  "好极了！"
+ ],
+ "h_greengoblin_eng_dlg_129": [
+  "Yes!",
+  "好！"
+ ],
+ "h_greengoblin_eng_dlg_130": [
+  "Yes!",
+  "好！"
+ ],
+ "h_greengoblin_eng_dlg_140": [
+  "Hello!",
+  "喂！"
+ ],
+ "h_greengoblin_eng_dlg_146": [
+  "Hello?",
+  "有人吗？"
+ ],
+ "h_ironfist_eng_dlg_040": [
+  "Get them!",
+  "干掉他们！"
+ ],
+ "h_ironfist_eng_dlg_041": [
+  "Let's go!",
+  "走吧！"
+ ],
+ "h_ironfist_eng_dlg_044": [
+  "Here they come.",
+  "他们来了！"
+ ],
+ "h_ironfist_eng_dlg_051": [
+  "All clear.",
+  "安全了。"
+ ],
+ "h_ironfist_eng_dlg_053": [
+  "All done.",
+  "全解决了。"
+ ],
+ "h_ironfist_eng_dlg_055": [
+  "Finally!",
+  "总算好了。"
+ ],
+ "h_ironfist_eng_dlg_056": [
+  "Let's move!",
+  "走吧！"
+ ],
+ "h_ironfist_eng_dlg_057": [
+  "Move",
+  "快走！"
+ ],
+ "h_ironfist_eng_dlg_060": [
+  "Get moving!",
+  "快走！"
+ ],
+ "h_ironfist_eng_dlg_063": [
+  "It's open!",
+  "门开了！"
+ ],
+ "h_ironfist_eng_dlg_068": [
+  "Check it",
+  "快看看。"
+ ],
+ "h_ironfist_eng_dlg_069": [
+  "Congratulations!",
+  "恭喜！"
+ ],
+ "h_ironfist_eng_dlg_074": [
+  "Good!",
+  "好！"
+ ],
+ "h_ironfist_eng_dlg_075": [
+  "Great!",
+  "好样的！"
+ ],
+ "h_ironfist_eng_dlg_076": [
+  "Right on!",
+  "好样的！"
+ ],
+ "h_ironfist_eng_dlg_077": [
+  "Good job!",
+  "干得好！"
+ ],
+ "h_lizard_eng_dlg_055": [
+  "Finally,",
+  "总算好了。"
+ ],
+ "h_lizard_eng_dlg_058": [
+  "Let's go.",
+  "走吧！"
+ ],
+ "h_lizard_eng_dlg_067": [
+  "Congratulations.",
+  "恭喜！"
+ ],
+ "h_lizard_eng_dlg_072": [
+  "Exceptional.",
+  "非同凡响！"
+ ],
+ "h_lizard_eng_dlg_074": [
+  "Incredible.",
+  "难以置信！"
+ ],
+ "h_lizard_eng_dlg_075": [
+  "Wonderful.",
+  "太好了！"
+ ],
+ "h_lizard_eng_dlg_081": [
+  "Spectacular!",
+  "真了不起！"
+ ],
+ "h_lizard_eng_dlg_087": [
+  "Hello?",
+  "有人吗？"
+ ],
+ "h_prowler_eng_dlg_059": [
+  "Phantoms!",
+  "幻影兽！"
+ ],
+ "h_prowler_eng_dlg_076": [
+  "We're good, Spidey.",
+  "搞定了，小蜘蛛。"
+ ],
+ "h_prowler_eng_dlg_079": [
+  "It's over.",
+  "结束了。"
+ ],
+ "h_prowler_eng_dlg_086": [
+  "Done.",
+  "搞定。"
+ ],
+ "h_prowler_eng_dlg_088": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_prowler_eng_dlg_090": [
+  "Move out.",
+  "出发！"
+ ],
+ "h_prowler_eng_dlg_093": [
+  "Get moving.",
+  "快走！"
+ ],
+ "h_prowler_eng_dlg_098": [
+  "Hey, look!",
+  "嘿，快看！"
+ ],
+ "h_prowler_eng_dlg_099": [
+  "Nice.",
+  "漂亮！"
+ ],
+ "h_prowler_eng_dlg_101": [
+  "Yeah.",
+  "好！"
+ ],
+ "h_prowler_eng_dlg_104": [
+  "That's great.",
+  "太好了！"
+ ],
+ "h_prowler_eng_dlg_106": [
+  "Amazing.",
+  "太厉害了！"
+ ],
+ "h_rhino_eng_dlg_053": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_rhino_eng_dlg_055": [
+  "Move out.",
+  "出发！"
+ ],
+ "h_rhino_eng_dlg_073": [
+  "Wow.",
+  "哇！"
+ ],
+ "h_rhino_eng_dlg_081": [
+  "Yeah.",
+  "好！"
+ ],
+ "h_sandman_eng_dlg_014": [
+  "Get ready.",
+  "准备好！"
+ ],
+ "h_sandman_eng_dlg_018": [
+  "phantoms",
+  "幻影兽！"
+ ],
+ "h_sandman_eng_dlg_066": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_sandman_eng_dlg_067": [
+  "Let's move.",
+  "走吧！"
+ ],
+ "h_sandman_eng_dlg_068": [
+  "Let's move.",
+  "走吧！"
+ ],
+ "h_sandman_eng_dlg_069": [
+  "Move out.",
+  "出发！"
+ ],
+ "h_sandman_eng_dlg_072": [
+  "Get moving.",
+  "快走！"
+ ],
+ "h_sandman_eng_dlg_085": [
+  "Yes.",
+  "好！"
+ ],
+ "h_sandman_eng_dlg_089": [
+  "Good job.",
+  "干得好！"
+ ],
+ "h_sandman_eng_dlg_091": [
+  "Wow.",
+  "哇！"
+ ],
+ "h_sandman_eng_dlg_100": [
+  "Yeah.",
+  "好！"
+ ],
+ "h_scorpion_eng_dlg_049": [
+  "Finally!",
+  "总算好了。"
+ ],
+ "h_scorpion_eng_dlg_051": [
+  "Move out!",
+  "出发！"
+ ],
+ "h_scorpion_eng_dlg_053": [
+  "Come on!",
+  "快点！"
+ ],
+ "h_scorpion_eng_dlg_062": [
+  "Yes!",
+  "好！"
+ ],
+ "h_scorpion_eng_dlg_067": [
+  "Terrific!",
+  "好极了！"
+ ],
+ "h_scorpion_eng_dlg_074": [
+  "Alright!",
+  "好！"
+ ],
+ "h_scorpion_eng_dlg_076": [
+  "Victory!",
+  "胜利了！"
+ ],
+ "h_scorpion_eng_dlg_123": [
+  "Come on.",
+  "快点！"
+ ],
+ "h_scorpion_eng_dlg_126": [
+  "Look at you.",
+  "瞧瞧你。"
+ ],
+ "h_scorpion_eng_dlg_134": [
+  "Trouble!",
+  "有麻烦！"
+ ],
+ "h_silversable_eng_dlg_007": [
+  "Contact!",
+  "发现敌人！"
+ ],
+ "h_silversable_eng_dlg_008": [
+  "Ambush!",
+  "有埋伏！"
+ ],
+ "h_silversable_eng_dlg_009": [
+  "Ambush!",
+  "有埋伏！"
+ ],
+ "h_silversable_eng_dlg_044": [
+  "Attack!",
+  "进攻！"
+ ],
+ "h_silversable_eng_dlg_073": [
+  "Excellent.",
+  "好极了！"
+ ],
+ "h_silversable_eng_dlg_076": [
+  "Great.",
+  "好样的！"
+ ],
+ "h_silversable_eng_dlg_077": [
+  "Fantastic.",
+  "太棒了！"
+ ],
+ "h_silversable_eng_dlg_078": [
+  "Exceptional.",
+  "非同凡响！"
+ ],
+ "h_silversable_eng_dlg_104": [
+  "Hello?",
+  "有人吗？"
+ ],
+ "h_silversable_eng_dlg_105": [
+  "Hello?",
+  "有人吗？"
+ ],
+ "h_surfergoblin_eng_dlg_011": [
+  "Incoming!",
+  "当心，来了！"
+ ],
+ "h_surfergoblin_eng_dlg_015": [
+  "Get ready.",
+  "准备好！"
+ ],
+ "h_surfergoblin_eng_dlg_061": [
+  "All done.",
+  "全解决了。"
+ ],
+ "h_surfergoblin_eng_dlg_063": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_surfergoblin_eng_dlg_065": [
+  "Move out.",
+  "出发！"
+ ],
+ "h_surfergoblin_eng_dlg_067": [
+  "Let's go.",
+  "走吧！"
+ ],
+ "h_surfergoblin_eng_dlg_071": [
+  "It's open.",
+  "门开了！"
+ ],
+ "h_surfergoblin_eng_dlg_078": [
+  "Good work.",
+  "干得好。"
+ ],
+ "h_surfergoblin_eng_dlg_081": [
+  "Good job.",
+  "干得好！"
+ ],
+ "h_surfergoblin_eng_dlg_082": [
+  "Wow.",
+  "哇！"
+ ],
+ "h_surfergoblin_eng_dlg_091": [
+  "Yeah!",
+  "好！"
+ ],
+ "h_surfergoblin_eng_dlg_136": [
+  "Hello?",
+  "有人吗？"
+ ],
+ "h_venom_eng_dlg_053": [
+  "Phantoms!",
+  "幻影兽！"
+ ],
+ "h_venom_eng_dlg_088": [
+  "Finally.",
+  "总算好了。"
+ ],
+ "h_venom_eng_dlg_107": [
+  "Nice.",
+  "漂亮！"
+ ],
+ "h_venom_eng_dlg_109": [
+  "Amusing.",
+  "有点意思。"
+ ],
+ "m_doctoroctopusboss_eng_dlg_011": [
+  "No!",
+  "不！"
+ ],
+ "m_doctoroctopusboss_eng_dlg_022": [
+  "Activate!",
+  "启动！"
+ ],
+ "m_doctoroctopusboss_eng_dlg_024": [
+  "Fire!",
+  "开火！"
+ ],
+ "m_greengoblinboss_eng_dlg_010": [
+  "Incoming!",
+  "当心，来了！"
+ ],
+ "m_greengoblinboss_eng_dlg_011": [
+  "Incoming!",
+  "当心，来了！"
+ ],
+ "m_greengoblinboss_eng_dlg_019": [
+  "I win!",
+  "我赢了！"
+ ],
+ "m_greengoblinboss_eng_dlg_035": [
+  "What? No!",
+  "什么？不！"
+ ],
+ "m_greengoblinboss_eng_dlg_037": [
+  "No!",
+  "不！"
+ ],
+ "m_sandmanboss_eng_dlg_013": [
+  "No!",
+  "不！"
+ ],
+ "m_sandmanboss_eng_dlg_014": [
+  "No!",
+  "不！"
+ ],
+ "m_scorpionboss_eng_dlg_014": [
+  "Take it!",
+  "接招！"
+ ],
+ "m_venomboss_eng_dlg_030": [
+  "No!",
+  "不！"
+ ]
+}
