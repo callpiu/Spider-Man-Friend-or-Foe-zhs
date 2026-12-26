@@ -1,5 +1,7 @@
 # 蜘蛛侠：敌友难辨｜PC 简体中文补丁
 
+完整项目总结请参阅 [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)。
+
 **[下载汉化整合包 v1.0.7](https://github.com/callpiu/Spider-Man-Friend-or-Foe-zhs/releases/download/v1.0.7/SpiderMan_FoF_118_Chinese_Bundle_v1.0.7.zip)** · [高清中文字幕过场动画（百度网盘，提取码 6666）](https://pan.baidu.com/s/1n4F-r-iA_Ckc8I526QGrSw?pwd=6666) · [B 站发布视频 · 非鱼er](https://www.bilibili.com/video/BV1wgUTz8Eg7)
 
 在 [網遊从者的原版文本汉化](https://www.bilibili.com/video/BV173xs6AEqp) 基础上，本项目将中文界面和字体适配到了 PC 英文版 **1.0.0.118**，并为实时演算剧情、战斗对白、队友接话、教学语音和天空母舰广播加入中文字幕。蜘蛛侠在战斗中的吐槽和唱歌台词也有对应字幕。
